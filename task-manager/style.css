@@ -1,0 +1,12 @@
+body {
+    font-family: 'Roboto', sans-serif;
+}
+
+.formView {
+    
+}
+
+.taskView {
+    display: flex;
+    flex-direction: column;
+}
